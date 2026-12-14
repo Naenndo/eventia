@@ -1,0 +1,22 @@
+{
+  "name": "Eventia - Marketplace de Proveedores",
+  "short_name": "Eventia",
+  "description": "Gestión privada de agenda y finanzas para saxofonista. Marketplace de proveedores para eventos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#020617",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "business"],
+  "lang": "es",
+  "dir": "ltr"
+}

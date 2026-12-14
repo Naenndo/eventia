@@ -1,0 +1,20 @@
+{
+  "tema": {
+    "color_primario": "#556B2F",
+    "color_fondo": "#FDFBF7",
+    "color_texto": "#2C2C2C",
+    "color_acento": "#B47B2B",
+    "fuente": "Plus Jakarta Sans"
+  },
+  "textos": {
+    "titulo": "Eventia",
+    "subtitulo": "Curaduría de proveedores para celebraciones memorables.",
+    "pie": "© 2026 Eventia. Todos los derechos reservados."
+  },
+  "secciones": {
+    "hero": true,
+    "galeria": true,
+    "precios": true,
+    "contacto": true
+  }
+}
